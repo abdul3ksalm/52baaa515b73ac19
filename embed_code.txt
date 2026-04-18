@@ -1,0 +1,10 @@
+Video URL:
+https://abdul3ksalm.github.io/player/?list=https://raw.githubusercontent.com/abdul3ksalm/52baaa515b73ac19/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://abdul3ksalm.github.io/player/?list=https://raw.githubusercontent.com/abdul3ksalm/52baaa515b73ac19/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English Signs): https://user-images.dizzyhost.tech/subtitles/bd96a5a6923d053bbbc69a69adbf2b91.ass
+  - eng (English Dubtitle): https://user-images.dizzyhost.tech/subtitles/30cdea9d41c7100eb949ed500183820c.ass
+  - eng (English): https://user-images.dizzyhost.tech/subtitles/62df1ea7a9166aeca49bf1fd21171440.ass
